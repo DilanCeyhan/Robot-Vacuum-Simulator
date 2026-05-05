@@ -1,0 +1,7 @@
+# Derleme ve geçici dosyalar
+build/
+*.exe
+*.o
+
+# Simülasyon çıktıları
+cleaning_report.txt

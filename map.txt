@@ -1,0 +1,12 @@
+House 1
+Room Number	(X1,Y1)		(X2,Y2)		Obstacle Number	(X1,Y1)
+Room 1		(0,0)		(40,15)		Obstacle 1	(30,10)
+Room 2		(0,15)		(40,35)		Obstacle 2	(20,20)
+Room 3		(0,35)		(40,50)		Obstacle 3	(40,40)
+Room 4		(40,0)		(70,15)		Obstacle 4	(50,10)
+Room 5		(70,0)		(100,15)	Obstacle 5	(80,10)
+Room 6		(70,15)		(100,50)	Obstacle 6	(90,40)
+Room 7		(40,15)		(70,25)		Obstacle 7	(60,20)
+Room 8		(40,25)		(50,35)		Obstacle 8	(42,30)
+Room 9		(50,25)		(60,35)		Obstacle 9	(52,30)
+Room 10		(60,25)		(70,50)		Obstacle 10	(65,40)
